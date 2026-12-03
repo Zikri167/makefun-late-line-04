@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Zikri167/makefun-late-line-04/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 [![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/Zikri167/makefun-late-line-04/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
 
-A one-line excuse for being late to work, entered in make.fun's "Late Line, Big Laugh" bounty. The program writes the line to `/output/entry.txt`: the standup ran without the speaker, so their chair attended as a proxy, took the minutes, and signed the speaker in under a hedged attendance status that is neither present nor absent.
+A one-line excuse for being late to work, entered in make.fun's "Late Line, Big Laugh" bounty. The program writes the line to `/output/entry.txt`: the speaker pays their alarm in 9-minute snoozes like installment payments, until at 8:41 the alarm refuses to accept any further installments and cuts the speaker off.
 
 ## Run it
 

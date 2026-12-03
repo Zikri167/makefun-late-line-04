@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const line =
-  "Standup started without me, so my chair took the minutes and signed me in 'present-ish'.";
+  "I paid my alarm in 9-minute snoozes; at 8:41 it refused further installments.";
 
 function validate(text: string): void {
   const chars = [...text];
